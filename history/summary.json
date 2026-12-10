@@ -706,11 +706,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/dev-david-sam.pantheonsite.io.ico",
     "slug": "david-sam-backup",
     "status": "down",
-    "uptime": "97.81%",
-    "uptimeDay": "99.80%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.07%",
+    "uptime": "97.80%",
+    "uptimeDay": "89.83%",
+    "uptimeWeek": "98.55%",
+    "uptimeMonth": "99.67%",
+    "uptimeYear": "99.04%",
     "time": 4962,
     "timeDay": 57,
     "timeWeek": 13920,
@@ -729,7 +729,7 @@
       "2026-05-30": 970,
       "2026-09-11": 236,
       "2026-09-10": 402,
-      "2026-12-10": 3
+      "2026-12-10": 146
     }
   },
   {
@@ -741,7 +741,7 @@
     "uptime": "97.41%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "74.68%",
+    "uptimeMonth": "75.01%",
     "uptimeYear": "91.76%",
     "time": 1516,
     "timeDay": 1009,
