@@ -59,7 +59,7 @@
     "timeDay": 194,
     "timeWeek": 247,
     "timeMonth": 213,
-    "timeYear": 250,
+    "timeYear": 246,
     "dailyMinutesDown": {
       "2026-11-09": 235,
       "2026-11-08": 1440,
@@ -82,7 +82,7 @@
     "timeDay": 634,
     "timeWeek": 508,
     "timeMonth": 571,
-    "timeYear": 411,
+    "timeYear": 410,
     "dailyMinutesDown": {
       "2026-01-23": 75,
       "2026-01-22": 6,
@@ -109,7 +109,7 @@
     "timeDay": 199,
     "timeWeek": 281,
     "timeMonth": 223,
-    "timeYear": 219,
+    "timeYear": 218,
     "dailyMinutesDown": {}
   },
   {
@@ -199,7 +199,7 @@
     "timeDay": 2189,
     "timeWeek": 2263,
     "timeMonth": 2270,
-    "timeYear": 2403,
+    "timeYear": 2409,
     "dailyMinutesDown": {
       "2026-05-10": 105,
       "2026-05-19": 79,
@@ -221,7 +221,7 @@
     "timeDay": 573,
     "timeWeek": 485,
     "timeMonth": 487,
-    "timeYear": 692,
+    "timeYear": 693,
     "dailyMinutesDown": {
       "2026-03-11": 38,
       "2026-05-10": 105,
@@ -243,7 +243,7 @@
     "timeDay": 310,
     "timeWeek": 249,
     "timeMonth": 243,
-    "timeYear": 199,
+    "timeYear": 198,
     "dailyMinutesDown": {
       "2026-01-23": 75,
       "2026-01-22": 6
@@ -264,7 +264,7 @@
     "timeDay": 3569,
     "timeWeek": 3132,
     "timeMonth": 2001,
-    "timeYear": 2112,
+    "timeYear": 2115,
     "dailyMinutesDown": {
       "2026-03-28": 209,
       "2026-03-29": 354,
@@ -310,7 +310,7 @@
     "timeDay": 396,
     "timeWeek": 384,
     "timeMonth": 356,
-    "timeYear": 548,
+    "timeYear": 549,
     "dailyMinutesDown": {
       "2026-05-10": 104,
       "2026-05-19": 78
@@ -349,7 +349,7 @@
     "timeDay": 911,
     "timeWeek": 887,
     "timeMonth": 783,
-    "timeYear": 629,
+    "timeYear": 630,
     "dailyMinutesDown": {
       "2026-01-23": 75,
       "2026-01-22": 6
@@ -410,7 +410,7 @@
     "timeDay": 335,
     "timeWeek": 390,
     "timeMonth": 360,
-    "timeYear": 500,
+    "timeYear": 501,
     "dailyMinutesDown": {
       "2026-05-10": 104
     }
@@ -430,7 +430,7 @@
     "timeDay": 540,
     "timeWeek": 482,
     "timeMonth": 429,
-    "timeYear": 567,
+    "timeYear": 568,
     "dailyMinutesDown": {
       "2026-01-15": 31,
       "2026-03-10": 40,
@@ -489,7 +489,7 @@
     "timeDay": 323,
     "timeWeek": 363,
     "timeMonth": 337,
-    "timeYear": 961,
+    "timeYear": 955,
     "dailyMinutesDown": {
       "2026-03-11": 37,
       "2026-05-10": 103
@@ -573,7 +573,7 @@
     "timeDay": 488,
     "timeWeek": 502,
     "timeMonth": 541,
-    "timeYear": 444,
+    "timeYear": 443,
     "dailyMinutesDown": {
       "2026-02-04": 56,
       "2026-02-13": 60
@@ -612,7 +612,7 @@
     "timeDay": 468,
     "timeWeek": 589,
     "timeMonth": 540,
-    "timeYear": 698,
+    "timeYear": 697,
     "dailyMinutesDown": {
       "2026-09-01": 285,
       "2026-10-21": 294
@@ -706,16 +706,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/dev-david-sam.pantheonsite.io.ico",
     "slug": "david-sam-backup",
     "status": "down",
-    "uptime": "97.64%",
+    "uptime": "97.60%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "69.73%",
-    "uptimeMonth": "93.03%",
-    "uptimeYear": "98.49%",
+    "uptimeWeek": "63.62%",
+    "uptimeMonth": "91.63%",
+    "uptimeYear": "98.37%",
     "time": 4949,
     "timeDay": 35,
     "timeWeek": 9802,
     "timeMonth": 12410,
-    "timeYear": 6304,
+    "timeYear": 6319,
     "dailyMinutesDown": {
       "2025-12-23": 40,
       "2025-12-29": 42,
@@ -729,7 +729,8 @@
       "2026-05-30": 970,
       "2026-09-11": 236,
       "2026-09-10": 402,
-      "2026-12-12": 842,
+      "2026-12-13": 18,
+      "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 769
     }
@@ -743,13 +744,13 @@
     "uptime": "97.42%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "81.64%",
+    "uptimeMonth": "83.04%",
     "uptimeYear": "91.76%",
     "time": 1512,
     "timeDay": 826,
     "timeWeek": 1016,
     "timeMonth": 1094,
-    "timeYear": 1627,
+    "timeYear": 1629,
     "dailyMinutesDown": {
       "2026-03-01": 963,
       "2026-02-28": 1440,
@@ -794,19 +795,18 @@
     "url": "https://laravel-10x.onrender.com",
     "icon": "https://cdn.jsdelivr.net/gh/ePlus-DEV/cdn.eplus.dev/img/icon/render-favicon-32x32.png",
     "slug": "laravel-10x-on-render",
-    "status": "up",
+    "status": "down",
     "uptime": "99.39%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "92.18%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "92.16%",
     "uptimeMonth": "98.20%",
     "uptimeYear": "97.99%",
-    "time": 8441,
-    "timeDay": 3870,
-    "timeWeek": 27095,
-    "timeMonth": 30515,
-    "timeYear": 11188,
+    "time": 8440,
+    "timeDay": 1955,
+    "timeWeek": 24389,
+    "timeMonth": 29592,
+    "timeYear": 11186,
     "dailyMinutesDown": {
-      "2026-03-28": 38,
       "2026-03-29": 738,
       "2026-03-30": 744,
       "2026-03-31": 496,
@@ -853,7 +853,8 @@
       "2026-09-01": 121,
       "2026-10-14": 155,
       "2026-12-10": 478,
-      "2026-12-09": 311
+      "2026-12-09": 311,
+      "2026-12-13": 2
     }
   }
 ]
